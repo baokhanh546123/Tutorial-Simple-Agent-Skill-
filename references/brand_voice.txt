@@ -1,0 +1,2 @@
+Summarize is limit 200 char 
+Always have 3 part : Context , Main Event and Infer 
